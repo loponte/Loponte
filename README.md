@@ -1,3 +1,5 @@
+>![Imagem girls count](https://count.getloli.com/@LopREADME?theme=cat-girls-yay&padding=5&offset=-4&align=center&scale=1.0&pixelated=1&darkmode=0&prefix=0)
+
 ## Sou o Loponte :)
 
 - Videomaker, Fotógrafo, Motion Designer & Designer Gráfico.
