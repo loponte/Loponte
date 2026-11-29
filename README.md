@@ -1,4 +1,4 @@
-   ![Imagem girls count](https://count.getloli.com/@LopREADME?theme=cat-girls-yay&padding=5&offset=23&align=top&scale=1.0&pixelated=1&darkmode=auto)
+   ![Imagem girls count](https://count.getloli.com/@LopREADME?theme=cat-girls-yay&padding=2&offset=0&align=center&scale=1.0&pixelated=1&darkmode=0&prefix=0)
 
 ## Sou o Loponte :)
 
